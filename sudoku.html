@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Sudoku</title>
+        <link rel="stylesheet" href="sudoku.css">
+    </head>
+    <body id="body">
+        <div id="login">
+            <div id="title">
+                Sudoku online
+            </div>
+            <div id="history">
+                Originated in 1895 as 'carré magique diabolique' (diabolical magic square) in the french newspaper 
+                'La France', Sudoku got its current rules in 1979 by the american Howard Garns who named it 'Number Place'.
+                The puzzle was introduced to Japan by Maki Kaji of the Nikoli puzzle company in 1984. 
+            </div>
+    
+            <div id="loginText">
+                To play please enter your username and password.
+            </div>
+            <div id="loginItem">
+                <input class="loginInput" id="username" placeholder="Username">
+                <input class="loginInput" id="password" placeholder="Password" type="password">
+                <button id="loginButton" onclick="login()">Enter</button>
+            </div>
+        </div>
+        <div id="chooseDifficultyPage">
+            <div id="halloPlayer"></div>
+            <div id="sizeOptions">
+                <div id="chooseSize">
+                <button class="size" id="6" onclick="setSize(this)" value="6">6</button>
+                <button class="size" id="8" onclick="setSize(this)" value="8">8</button>
+                <button class="size" id="9" onclick="setSize(this)" value="9">9</button>
+                <button class="size" id="10" onclick="setSize(this)" value="10">10</button>
+                <button class="size" id="12" onclick="setSize(this)" value="12">12</button>
+                <button class="size" id="15" onclick="setSize(this)" value="15">15</button>
+                <button class="size" id="16" onclick="setSize(this)" value="16">16</button>
+                <button class="size" id="20" onclick="setSize(this)" value="20">20</button>
+            </div>
+            <button class="difficultySettings" id="easy" onclick="setDifficulty(this)" value="65">Easy</button>
+            <button class="difficultySettings" id="manageable" onclick="setDifficulty(this)" value="45">Manageable</button>
+            <button class="difficultySettings" id="hard" onclick="setDifficulty(this)" value="27">Hard</button>
+            <button class="difficultySettings" id="Crazy" onclick="setDifficulty(this)" value="21">Crazy</button>
+            <button id="back" onclick="switchPages(true, 'login')">Back</button>
+            </div>
+        </div>
+        <div id="gamePage">
+            <table id="board">
+
+            </table>
+            <div id="numberButtons">
+            </div>
+            <div id="colorChangeButtons">
+                <button class="colorChangeButton" id="blue" onclick="numberAndColor(this)"> </button> 
+                <button class="colorChangeButton" id="orange" onclick="numberAndColor(this)"> </button> 
+                <button class="colorChangeButton" id="green" onclick="numberAndColor(this)"> </button> 
+            </div>
+                <button id="checkAnswer" onclick="checkMatrix(gameMatrix, playerMatrix)">Check my answer</button>
+        </div>
+        <div id="winPage">
+            You Won!
+            <button id="reset" onclick="switchPages(true, 'chooseDifficultyPage')">Play again</button>
+        </div>
+        <script src="sudoku.js"></script>
+    </body>
+</html>

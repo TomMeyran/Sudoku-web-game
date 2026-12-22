@@ -1,0 +1,135 @@
+#body{
+    background-color: #a38740;
+}
+#title{
+    font-size: xx-large;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+#login{
+    display: flex;
+    flex-direction: column;
+    margin: 2%;
+    align-items: center;
+}
+#loginText{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size: large;
+}
+#loginItem{ 
+    border: green 2px solid;
+    margin: 1%;
+}
+
+/* difficulty settings page */
+.difficultySettings{
+    border: solid green 2px;
+    width: 30%;
+    height: 5%;
+    align-items: center;
+    margin: 5%; 
+}
+#chooseDifficultyPage{
+    display: none;
+    flex-direction: column;
+}
+#halloPlayer{
+    width: 100%;
+    text-align: center;
+}
+#sizeOptions{
+    display: flex;
+}
+
+
+#gamePage{
+    display: none;
+}
+
+.size{
+    display: flex;
+    background-color: gold;
+}
+
+#easy{
+    background-color: green;
+}
+
+#manageable{
+    background-color: yellow;
+}
+
+#hard{
+    background-color: red;
+}
+
+#Crazy{
+    background-color: black;
+    color: red;
+}
+
+#board{
+    border: solid 3px black;
+    border-collapse: collapse;
+    flex-direction: column;
+    font-size: xx-large;
+    align-items: center;
+    align-self: center;
+    align-content: center;
+}
+
+#numberButtons{
+    margin-left: 5%;
+}
+#eraseNumberButton{
+    background-color: grey;
+}
+
+.numButton{
+    background-color: gold;
+    min-height: 30px;
+    min-width: 25px;
+    vertical-align: middle;
+}
+
+#colorChangeButtons{
+    display: flex;
+    flex-direction: column;
+    margin-left: 5%;
+}
+
+.colorChangeButton{
+    min-height: 30px;
+    min-width: 30px;
+    height: 3%;
+    width: 3%;
+}
+
+#blue{
+    background-color: blue;
+}
+
+#orange{
+    background-color: orangered;
+}
+
+#green{
+    background-color: green;
+}
+
+#checkAnswer{ 
+    width: 6%;
+    min-width: 50px;
+    height: 4%;
+    min-height: 30px;
+    margin-left: 5%;
+}
+
+#winPage{
+    display: none;
+    flex-direction: column;
+    align-content: center;
+}
